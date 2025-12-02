@@ -1,0 +1,7 @@
+{
+  "name": "Linkie",
+  "description": "A Gemini-powered conversational agent that researches topics, outlines content, and generates viral LinkedIn posts with a seamless approval workflow.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
